@@ -18,6 +18,6 @@ Mod 包存放在本仓库的固定 GitHub Release `mod-repository` 中；新 Mod
 
 ## 提交 Mod
 
-打开一个Issue,向lzup333申请提交Mod,待审核通过后即可进入仓库
+打开一个Issue,向我们申请提交Mod,待审核通过后即可进入仓库
 
 仓库维护者会重新生成标准化下载包和索引，并在合并前检查包内容与校验值。
