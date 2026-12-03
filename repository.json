@@ -1,0 +1,10 @@
+{
+  "name": "Community-TEFKernel-LuaLoader-Mods",
+  "schemaVersion": 1,
+  "packageType": "Mod",
+  "loader": "lzup333.lualoader",
+  "index": "index.json",
+  "loaderMinVersionCode": 37,
+  "loaderMinVersion": "2.3.3",
+  "distribution": "https://github.com/lzup333/Community-TEFKernel-LuaLoader-Mods/releases/tag/mod-repository"
+}
